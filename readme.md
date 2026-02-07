@@ -15,13 +15,13 @@
 ### 🔹 ImageGuard
 - Image tampering detection using ML
 - Python, TensorFlow, Flask  
-🔗 https://github.com/your-username/imageguard
+🔗 https://github.com/adhisha260-afk/imageguard
 
 ### 🔹 Another Project
-- Short description
-- Tech used
+- Blood Bank Management,Collage Event Management
+- java,python,SQL
 
 ## 📫 Contact
-- Email: yourmail@gmail.com
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/yourname
+- Email: adhishanil64@gmail.com
+- GitHub: https://github.com/adhisha260-afk
+- LinkedIn: https://linkedin.com/in/adhish anil
